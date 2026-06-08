@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: block;
+    background: #222;
+    color: white;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark and Light Theme button */
+body.light {
+    background: #f4f4f4;
+    color: #111;
+}
+
+body.light nav {
+    background: #efe;
+    border-bottom: 1px solid #ddd;
+}
+
+body.light .logo {
+    color: #111;
+}
+
+.nav-tab {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    font-size: 2rem; 
+    text-transform: uppercase;
+}
+
+h1 span {
+    color: rgb(255, 255, 69);
+}
+/* Theme button */
+#theme {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+#theme:hover {
+    transform: scale(1.1);
+    transition: .5s;
+}
+
+.container {
+    width: 90%;
+    max-width: 350px;
+    background: #555;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 10px auto;
+    box-shadow: 5px 6px 5px rgba(0, 0, 0, 0.1);
+}
+
+#clock {
+    background: linear-gradient(135deg, yellow 10%, cyan 90%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: all .1s;
+    font-family: 'Space Mono', monospace;
+    font-size: 50px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    line-height: 0.9;
+}
+
+.clock-date {
+    font-size: 1rem;
+    color: #efe;
+    margin-top: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.nextBtn {
+    background: #3b82f6;
+    color: white;
+    margin-top: 10px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nextBtn:hover {
+    transform: scale(1.2);
+    transition: .5s;
+    box-shadow: 2px 3px 2px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    width: 100%;
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.card.active {
+    display: block;
+}
+
+input {
+    padding: 10px;
+    width: 150px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.set {
+    background: green;
+    color: white;
+}
+
+.set:hover {
+    box-shadow: 2px 3px 2px rgba(0, 0, 0, 0.1);
+}
+
+.stop {
+    background: red;
+    color: white;
+}
+
+.stop:hover {
+    box-shadow: 2px 3px 2px rgba(0, 0, 0, 0.1);
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 18px;
+}
